@@ -1,0 +1,77 @@
+.root {
+  background-size: cover;
+  background-position: center;
+  background-image: linear-gradient(250deg, rgba(149, 255, 0, 0) 0%, rgb(32, 20, 13) 60%),
+  url("../../assets/img/istockphoto-883982336-612x612.jpg");
+  padding-top: calc(var(--mantine-spacing-xl) * 3);
+  padding-bottom: calc(var(--mantine-spacing-xl) * 3);
+  @media (max-width: $mantine-breakpoint-md) {
+    height: 100vh;
+  }
+  
+}
+
+.inner {
+  display: flex;
+  justify-content: space-between;
+
+  @media (max-width: $mantine-breakpoint-md) {
+    flex-direction: column;
+  }
+}
+
+.image {
+  @media (max-width: $mantine-breakpoint-md) {
+    display: none;
+  }
+}
+
+.content {
+  padding-top: calc(var(--mantine-spacing-xl) * 2);
+  padding-bottom: calc(var(--mantine-spacing-xl) * 2);
+  margin-right: calc(var(--mantine-spacing-xl) * 3);
+
+  @media (max-width: $mantine-breakpoint-md) {
+    margin-right: 0;
+  }
+}
+
+.title {
+  color: var(--mantine-color-white);
+  font-family:
+    Greycliff CF,
+    var(--mantine-font-family);
+  font-weight: 900;
+  line-height: 1.05;
+  max-width: 500px;
+  font-size: 72px;
+
+  @media (max-width: $mantine-breakpoint-md) {
+    max-width: 100%;
+    font-size: 52px;
+    line-height: 1;
+  }
+}
+
+.description {
+  color: var(--mantine-color-white);
+  opacity: 0.75;
+  max-width: 500px;
+
+  @media (max-width: $mantine-breakpoint-md) {
+    max-width: 100%;
+  }
+}
+
+.control {
+  padding-left: 50px;
+  padding-right: 50px;
+  font-family:
+    Greycliff CF,
+    var(--mantine-font-family);
+  font-size: 22px;
+
+  @media (max-width: $mantine-breakpoint-md) {
+    width: 100%;
+  }
+}

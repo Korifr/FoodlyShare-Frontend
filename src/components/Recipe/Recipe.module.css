@@ -1,0 +1,43 @@
+.headerRecipe {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .ButtonTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .author {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .authorInfo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .simpleGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 16px; 
+  }
+
+  .imgRecipe {
+    @media (max-width: $mantine-breakpoint-sm) {
+      height: 200px;
+    }
+  }
+  
+  @media (max-width: 640px) { 
+    .simpleGrid {
+      grid-template-columns: 1fr; 
+    }
+  }

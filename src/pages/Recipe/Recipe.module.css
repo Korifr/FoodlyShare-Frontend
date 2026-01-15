@@ -1,0 +1,19 @@
+.simpleGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 16px; 
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 640px) { 
+    .simpleGrid {
+      grid-template-columns: 1fr; 
+    }
+  }
+  
